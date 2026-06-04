@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyboardQuiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+
+</head>
+<body>
+    <header>
+        <nav class="top-nav">
+            <ul>
+                <li class="dropdown-nav">
+                    <a href="#">Meny</a>
+                    <div class="dropdown-content">
+                        <a href="#q1">Fråga 1</a>
+                        <a href="#q2">Fråga 2</a>
+                        <a href="#q3">Fråga 3</a>
+                        <a href="#q4">Fråga 4</a>
+                        <a href="#q5">Fråga 5</a>
+                        <a href="#q6">Fråga 6</a>
+                        <a href="#q7">Fråga 7</a>
+                        <a href="#q8">Fråga 8</a>
+                        <a href="#q9">Fråga 9</a>
+                        <a href="#q10">Fråga 10</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <button id="change-theme">
+            <span class="material-symbols-outlined" id="theme-icon">dark_mode</span>
+        </button>
+    </header>
+
+    <main>
+        <div class="main-quiz-container">
+            <div class="main-container-heading"><h1>VÄLKOMMEN TILL TANGENTBORDSQUIZET</h1></div>
+                <label>
+                    Ditt namn:
+                    <input type="text" name="name" id="user-name" class="name-input">
+                </label>
+                <div class="img-container"><img src="img/keyboard_closeup.png" alt="tangentbord"></div>
+            <a href="#q1" class="next-button">Sätt igång</a>
+        </div>
+
+        <div id="q1"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 1</h2>
+                <p>Vilken är den vanligaste visuella layouten för ett tangentbord?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q1" value="A" id="q1-a">
+                        <span class="radio-btn"></span>
+                            A. AZERTY
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="B" id="q1-b">
+                        <span class="radio-btn"></span>
+                            B. QWERTY
+                    </label>
+                </div>
+                <!-- <div class="img-container">En bild</div> -->
+            </div>
+            <a href="#q2" class="next-button">Nästa fråga</a>
+        </div>
+        
+        <div id="q2"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 2</h2>
+                <p>Vad är PCB?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q2" value="A" id="q2-a">
+                        <span class="radio-btn"></span>
+                            A. Tekniska namnet för tangentbordets sladd 
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q2" value="B" id="q2-b">
+                        <span class="radio-btn"></span>
+                            B. Tangentbordets kretskort
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q2" value="C" id="q2-c">
+                        <span class="radio-btn"></span>
+                            C. Ljussättningen under tangentbordet
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q2" value="D" id="q2-d">
+                        <span class="radio-btn"></span>
+                            D. Materialet på tangenterna
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q3" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q3"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 3</h2>
+                <p>Vad gör en switch?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q3" value="A" id="q3-a">
+                        <span class="radio-btn"></span>
+                            A. Byter tangentbordets språk
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q3" value="B" id="q3-b">
+                        <span class="radio-btn"></span>
+                            B. Registrerar tangenttryck
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q3" value="C" id="q3-c">
+                        <span class="radio-btn"></span>
+                            C. Reglerar tangentbordets höjd
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q3" value="D" id="q3-d">
+                        <span class="radio-btn"></span>
+                            D. Slår på/av specialtangenter
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q4" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q4"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 4</h2>
+                <p>På vilken layout måste man trycka Shift+; för att göra en punkt?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q4" value="A" id="q4-a">
+                        <span class="radio-btn"></span>
+                            A. AZERTY
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q4" value="B" id="q4-b">
+                        <span class="radio-btn"></span>
+                            B. Dvorak
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q5" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q5"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 5</h2>
+                <p>Vilka av dessa är en typ av switch?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-checkmark">
+                        <input checked type="checkbox" name="q5" value="A" id="q5-a">
+                        <span class="checkmark"></span>
+                            A. Linjär
+                    </label>
+                    <label class="custom-checkmark">
+                        <input type="checkbox" name="q5" value="B" id="q5-b">
+                        <span class="checkmark"></span>
+                            B. Modulär
+                    </label>
+                    <label class="custom-checkmark">
+                        <input type="checkbox" name="q5" value="C" id="q5-c">
+                        <span class="checkmark"></span>
+                            C. Taktil
+                    </label>
+                    <label class="custom-checkmark">
+                        <input type="checkbox" name="q5" value="D" id="q5-d">
+                        <span class="checkmark"></span>
+                            D. Clicky
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q6" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q6"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 6</h2>
+                <p>Vad står förkortningen TKL för?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q6" value="A" id="q6-a">
+                        <span class="radio-btn"></span>
+                            A. Ten keyless
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q6" value="B" id="q6-b">
+                        <span class="radio-btn"></span>
+                            B. Triple key layout
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q6" value="C" id="q6-c">
+                        <span class="radio-btn"></span>
+                            C. Thinking key layer
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q6" value="D" id="q6-d">
+                        <span class="radio-btn"></span>
+                            D. True key layout
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q7" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q7"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 7</h2>
+                <p>Vad är N-Key Rollover?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q7" value="A" id="q7-a">
+                        <span class="radio-btn"></span>
+                            A. Skydd mot för hårda knapptryck
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q7" value="B" id="q7-b">
+                        <span class="radio-btn"></span>
+                            B. Ser till att alla tangenter registreras vid knapptryck
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q7" value="C" id="q7-c">
+                        <span class="radio-btn"></span>
+                            C. En grej man kan lägga på tangentbordet för att undvika feltryck 
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q7" value="D" id="q7-d">
+                        <span class="radio-btn"></span>
+                            D. En mekanism för som gör att N-tangenten inte går sönder
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q8" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q8"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 8</h2>
+                <p>Vad är genomsnittliga hastigheten för skrivande på tangentbord?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q8" value="A" id="q8-a">
+                        <span class="radio-btn"></span>
+                            A. 37 ord per minut
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q8" value="B" id="q8-b">
+                        <span class="radio-btn"></span>
+                            B. 55 ord per minut
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q8" value="C" id="q8-c">
+                        <span class="radio-btn"></span>
+                            C. 29 ord per minut
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q8" value="D" id="q8-d">
+                        <span class="radio-btn"></span>
+                            D. 40 ord per minut
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q9" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q9"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 9</h2>
+                <p>Vilket år kom det första trådlösa Apple-tangentbordet?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q9" value="A" id="q9-a">
+                        <span class="radio-btn"></span>
+                            A. 2005
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q9" value="B" id="q9-b">
+                        <span class="radio-btn"></span>
+                            B. 2002
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q9" value="C" id="q9-c">
+                        <span class="radio-btn"></span>
+                            C. 2007
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q9" value="D" id="q9-D">
+                        <span class="radio-btn"></span>
+                            D. 2003
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#q10" class="next-button">Nästa fråga</a>
+        </div>
+
+        <div id="q10"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2>Fråga 10</h2>
+                <p>Med vilket kortkommando kan du öppna Aktivitetshanteraren i Windows?</p>
+            </div>
+            <div class="answer-img-container">
+                <div class="answer-container">
+                    <label class="custom-radio">
+                        <input checked type="radio" name="q10" value="A" id="q10-a">
+                        <span class="radio-btn"></span>
+                            A. Ctrl+Alt+A
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q10" value="B" id="q10-b">
+                        <span class="radio-btn"></span>
+                            B. Ctrl+Shift+Esc
+                    </label>
+                </div>
+                <!-- <div class="img-container"></div> -->
+            </div>
+            <a href="#result-target" class="next-button">Detta vara sista frågan, gå till resultat</a>
+        </div>
+
+        <div id="result-target"></div>
+        <div class="main-quiz-container">
+            <div class="main-container-heading">
+                <h2 id="result-heading">Ditt resultat</h2>
+            </div>
+            <button id="results-btn" class="next-button">Visa resultat</button>
+            <div class="result-container">
+                <p id="display-result"></p>
+                <ol id="result-list"></ol>
+            </div>
+            <table>
+                <tr>
+                    <th><span class= "material-symbols-outlined red">sentiment_very_dissatisfied</span></th>
+                    <th><span class= "material-symbols-outlined yellow">sentiment_content</span></th>
+                    <th><span class= "material-symbols-outlined green">sentiment_very_satisfied</span></th>
+                </tr>
+                <tr>
+                    <td> = under 50% rätta svar </td>
+                    <td> = 50 - 75% rätta svar </td>
+                    <td> = över 75% rätta svar </td>
+                </tr>   
+            </table>
+        </div>
+    </main>
+    <footer>Ellens quiz © 2025</footer>
+</body>
+</html>

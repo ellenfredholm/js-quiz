@@ -1,0 +1,321 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Jost, Geneva, Tahoma, sans-serif;
+    background-image: linear-gradient(to bottom, #3F1A8B, #5B0E58);
+    height: 100% 100vh;
+}
+
+body.dark-mode {
+    background-image: linear-gradient(to bottom, #1a0b38, #2f072d);
+    transition-duration: 0.6s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.top-nav ul {
+    display: flex;
+    list-style-type: none;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+
+.top-nav ul li {
+    float: left;
+
+}
+
+a {
+    font-family: Jost, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: black; 
+}
+
+.dropdown-nav {
+    position: relative;
+    display: inline-block;
+    margin-right: 20px;
+    background-color: #D2C0DA;
+    padding: 8px 10px;
+    border-radius: 4px;
+    width: 120px;;
+}
+
+.dropdown-nav:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    position: absolute;
+    display: none;
+    background-color: #D2C0DA;
+    width: 120px;
+    border-radius: 4px;
+    overflow: hidden;
+    
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown-content a:hover {
+    background-color: rgb(255, 255, 255);
+}
+
+#change-theme {
+    display: flex;
+    padding: 6px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    border: solid white;
+    cursor: pointer;
+}
+
+.next-button{
+    text-decoration: none;
+    color: black;
+    padding: 6px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: solid white;
+    background-color: white;
+    cursor: pointer;
+    font-family: Jost, Geneva, Tahoma, sans-serif;
+    font-size: 1em;
+}
+
+.next-button:hover {
+    border: 2px solid rgb(123, 66, 123);
+}
+
+.name-input {
+    padding: 6px;
+    outline: none;
+    border-radius: 4px;
+    border-style: none;
+    transition-duration: 0.4s;
+}
+
+.name-input:focus {
+    border: 2px solid rgb(123, 66, 123);
+    border-radius: 4px;
+    
+}
+
+#user-name {
+    font-family: Jost, Geneva, Tahoma, sans-serif;
+    margin-bottom: 60px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.main-quiz-container {
+    background-color: #D2C0DA;
+    width: 820px;
+    height: 520px;
+    border: solid black;
+    border-radius: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    transition-duration: 0.4s;
+    justify-content: space-between;
+    
+}
+
+.dark-mode.main-quiz-container {
+    background-color: rgb(21, 21, 21);
+    color: white;
+    border: solid white;
+}
+
+.next-button.dark-mode, .dropdown-nav.dark-mode {
+    background-color: rgb(21, 21, 21);
+    color: white;
+    border: solid white;
+}
+
+.dropdown-content a.dark-mode {
+    background-color: rgb(21, 21, 21);
+    color: white;
+    border: solid white;
+    border-top: none;
+}
+
+.dropdown-content a.dark-mode:hover {
+    background-color: rgb(33, 33, 33);
+}
+
+.next-button.dark-mode:hover {
+    background-color: rgb(33, 33, 33);
+}
+
+body.dark-mode a {
+    color: white;
+}
+
+.main-container-heading {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.answer-img-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.answer-container {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    padding: 40px;
+    gap: 20px;
+}
+
+.result-container {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 100px;
+}
+
+
+#display-result, #result-list {
+    transition: 0.6s;
+    opacity: 0;
+}
+
+#display-result.showing, #result-list.showing {
+    opacity: 1;
+}
+
+#display-result.showing {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+label {
+    text-align: center;
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0;
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+    transform: scale(1.4);
+    display: inline-block;
+}
+
+.red {
+    color: rgb(230, 5, 5);
+    
+}
+
+.yellow {
+    color: #d7d71aff;
+}
+
+.green {
+    color: #0baf23ff;
+}
+
+th, td {
+    border: 2px solid;
+    padding: 6px;
+
+}
+
+table {
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.custom-radio .radio-btn {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #484848;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+    transition: 0.4s;
+}
+
+.custom-radio, .custom-checkmark {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.custom-radio input:checked + .radio-btn {
+    background-color: #535353;
+    border-color: #000000;
+}
+
+.custom-radio:hover .radio-btn {
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.custom-checkmark .checkmark {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #484848;
+    border-radius: 2px;
+    display: inline-block;
+    margin-right: 8px;
+    transition: 0.4s;
+}
+
+.custom-checkmark input:checked + .checkmark {
+    background-color: #535353;
+    border-color: #000000;
+}
+
+.custom-checkmark:hover .checkmark {
+    background-color: rgb(255, 255, 255);
+}
+
+img {
+    max-width: 300px;
+    border-radius: 6px;
+    border: 1.5px solid rgb(86, 85, 85);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
